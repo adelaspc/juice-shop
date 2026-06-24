@@ -2,6 +2,7 @@ name: "CI/CD Pipeline"
 on:
   push:
     branches-ignore:
+      - ci-small
       - l10n_develop
       - gh-pages
     paths-ignore:
@@ -12,6 +13,8 @@ on:
     tags-ignore:
       - '*'
   pull_request:
+    branches-ignore:
+      - ci-small
     paths-ignore:
       - '*.md'
       - 'LICENSE'

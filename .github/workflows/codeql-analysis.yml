@@ -2,7 +2,11 @@ name: "CodeQL Scan"
 
 on:
   push:
+    branches-ignore:
+      - ci-small
   pull_request:
+    branches-ignore:
+      - ci-small
 
 jobs:
   analyze:
